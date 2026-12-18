@@ -1,0 +1,4 @@
+sector,portfolio_weight,benchmark_weight,portfolio_return,benchmark_return
+Financials,0.40,0.30,0.05,0.04
+Resources,0.20,0.30,-0.01,-0.02
+Industrials,0.40,0.40,0.05,0.06
